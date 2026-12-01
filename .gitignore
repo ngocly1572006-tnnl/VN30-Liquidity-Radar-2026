@@ -25,8 +25,8 @@ _offline_backup/
 *.zip
 
 # Market data and databases
-data/
-data_sample/
+/data/
+/data_sample/
 *.db
 *.sqlite
 *.sqlite3
