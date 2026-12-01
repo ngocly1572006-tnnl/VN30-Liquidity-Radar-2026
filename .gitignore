@@ -1,0 +1,43 @@
+﻿# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Backups
+_offline_backup/
+*.bak
+*backup*
+*.zip
+
+# Market data and databases
+data/
+data_sample/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.jsonl
+*.log
+
+# Research data pending redistribution permission
+validation_results/
+
+# System files
+.DS_Store
+Thumbs.db
